@@ -1,18 +1,29 @@
-# Ahmad Wildan Abdillah
+<p align="left">
+  <img src="./header.svg" alt="Ahmad Wildan Abdillah" />
+</p>
 
-Founder & Lead Developer at **[Vixel Creative](https://vixelcreative.codes) ↗**  
-Crafting high-performance web applications, scalable digital systems, and clean interfaces.
+Building minimalist, high-performance web applications, mobile systems, and open-source developer tools at **[Vixel Creative](https://vixelcreative.codes)**.
 
 ---
 
-### ✦ Selected Works
+### Selected Works
 
 - **Puskeswan** — Public animal healthcare reporting & management platform *(Internal System)*.
-- **[Shotflow](https://shotflow.vixelcreative.codes) ↗** — Photography & video production workflow system for creative studios.
+- **[BeresinCV](https://beresincv.vixelcreative.codes)** — AI-powered CV review and career optimization engine.
+- **[Shotflow](https://shotflow.vixelcreative.codes)** — Photography & video production workflow system for creative studios.
+- **[Wargahub](https://wargahub.vixelcreative.codes)** — Modern community treasury and resident management platform.
 
 ---
 
-### ✦ Tech Stack
+### Open-Source & Free Templates
+
+- **[skill_fdk](https://github.com/amdwildanabdillah/skill_fdk)** — 6 AI Agent Skills & ready-to-use `.docx` templates (A5/A4, Heading 1-8, auto TOC) for FDK UINSA academic writing.
+- **[skill_pasca_uinsa](https://github.com/amdwildanabdillah/skill_pasca_uinsa)** — 6 AI Agent Skills & B5 `.docx` templates for Pascasarjana UINSA papers, theses, and dissertations.
+- **[Web Portfolio Templates](https://idanabdll.me/work/development)** — Minimalist Nuxt & Vanilla portfolio starters *(Dark, Soft Pastel, and Public Speaker editions)*.
+
+---
+
+### Tech Stack
 
 **Frontend & Mobile**  
 <p align="left">
@@ -26,12 +37,12 @@ Crafting high-performance web applications, scalable digital systems, and clean 
 
 **Workflow & Tools**  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma" alt="Workflow & Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,linux" alt="Workflow & Tools" />
 </p>
 
 ---
 
-### ✦ Activity & Metrics
+### Activity & Metrics
 
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=amdwildanabdillah&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" height="160" />
@@ -39,7 +50,7 @@ Crafting high-performance web applications, scalable digital systems, and clean 
 
 ---
 
-### ✦ Connect
+### Connect
 
 <p align="left">
   <a href="https://idanabdll.me" target="_blank">
