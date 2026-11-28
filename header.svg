@@ -1,0 +1,26 @@
+<svg width="720" height="84" viewBox="0 0 720 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    700&amp;display=swap');
+    .title {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      fill: #F0F6FC;
+      letter-spacing: -0.02em;
+    }
+    .dot {
+      fill: #C5FF00;
+    }
+    .subtitle {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      fill: #8B949E;
+    }
+    .brand {
+      fill: #C5FF00;
+    }
+  </style>
+  <text x="0" y="38" class="title">AHMAD WILDAN ABDILLAH<tspan class="dot">.</tspan></text>
+  <text x="0" y="66" class="subtitle">Founder &amp; Lead Developer at <tspan class="brand">Vixel Creative</tspan> · Frontend Web &amp; Cross-Platform Mobile</text>
+</svg>
