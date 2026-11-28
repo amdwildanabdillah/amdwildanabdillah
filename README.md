@@ -19,7 +19,9 @@ Building minimalist, high-performance web applications, mobile systems, and open
 
 - **[skill_fdk](https://github.com/amdwildanabdillah/skill_fdk)** — 6 AI Agent Skills & ready-to-use `.docx` templates (A5/A4, Heading 1-8, auto TOC) for FDK UINSA academic writing.
 - **[skill_pasca_uinsa](https://github.com/amdwildanabdillah/skill_pasca_uinsa)** — 6 AI Agent Skills & B5 `.docx` templates for Pascasarjana UINSA papers, theses, and dissertations.
-- **[Web Portfolio Templates](https://idanabdll.me/work/development)** — Minimalist Nuxt & Vanilla portfolio starters *(Dark, Soft Pastel, and Public Speaker editions)*.
+- **[nuxtportfoliotemplate](https://github.com/amdwildanabdillah/nuxtportfoliotemplate)** — Open-source Nuxt portfolio template with a dark, bold look and local or Supabase mode.
+- **[nuxtportfoliotemplate-soft](https://github.com/amdwildanabdillah/nuxtportfoliotemplate-soft)** — Soft pastel Nuxt portfolio template built with Tailwind CSS and Supabase.
+- **[portfolio-template-v2_by-vixel](https://github.com/amdwildanabdillah/portfolio-template-v2_by-vixel)** — Minimalist vanilla HTML/CSS portfolio starter template.
 
 ---
 
