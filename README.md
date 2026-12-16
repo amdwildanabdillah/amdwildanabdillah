@@ -1,79 +1,62 @@
-<p align="left">
-  <img src="./header.svg?v=2" alt="Ahmad Wildan Abdillah" />
-</p>
+<div align="center">
 
-Building minimalist, high-performance web applications, mobile systems, and open-source developer tools at **[Vixel Creative](https://vixelcreative.codes)**.
+<img src="./banner.svg" alt="Ahmad Wildan Abdillah, AI-Assisted Developer. Digitize the mess. Automate the rest." width="100%">
 
----
+</div>
 
-### Selected Works
-
-- **Puskeswan**: Public animal healthcare reporting & management platform *(Internal System)*.
-- **[BeresinCV](https://beresincv.vixelcreative.codes)**: AI-powered CV review and career optimization engine.
-- **[Shotflow](https://shotflow.vixelcreative.codes)**: Photography & video production workflow system for creative studios.
-- **[Wargahub](https://wargahub.vixelcreative.codes)**: Modern community treasury and resident management platform.
+AI-assisted developer building web apps, mobile systems, and developer tools at [Vixel Creative](https://vixelcreative.codes).
+Human-led decisions, AI in the loop.
 
 ---
 
-### Open-Source & Free Templates
+## About
 
-- **[skill_fdk](https://github.com/amdwildanabdillah/skill_fdk)**: 6 AI Agent Skills & ready-to-use `.docx` templates (A5/A4, Heading 1-8, auto TOC) for FDK UINSA academic writing.
-- **[skill_pasca_uinsa](https://github.com/amdwildanabdillah/skill_pasca_uinsa)**: 6 AI Agent Skills & B5 `.docx` templates for Pascasarjana UINSA papers, theses, and dissertations.
-- **[nuxtportfoliotemplate](https://github.com/amdwildanabdillah/nuxtportfoliotemplate)**: Open-source Nuxt portfolio template with a dark, bold look and local or Supabase mode.
-- **[nuxtportfoliotemplate-soft](https://github.com/amdwildanabdillah/nuxtportfoliotemplate-soft)**: Soft pastel Nuxt portfolio template built with Tailwind CSS and Supabase.
-- **[portfolio-template-v2_by-vixel](https://github.com/amdwildanabdillah/portfolio-template-v2_by-vixel)**: Minimalist vanilla HTML/CSS portfolio starter template.
+```bash
+$ git log --graph --oneline
 
----
+* 7c3e9a1 (HEAD -> main) building Vixel Creative: web apps, mobile systems, dev tools
+* 4b81d20 shipped Puskeswan, clinic management for UPT Puskeswan Trenggalek
+* e92f5c6 shipped BeresinCV, AI CV tidy-up for job seekers
+* 1d7a3f4 open-sourced skill_fdk and skill_pasca_uinsa for UINSA thesis writing
+* a05c8be film "Upeksha" took 2nd place, Sarasehan Forkomnas KPI 2022
+* 0000001 init: Komunikasi Penyiaran Islam, UINSA Surabaya
 
-### Tech Stack
+$ git status
+On branch main. Open to work: Surabaya / remote, development roles.
+```
 
-**Frontend & Mobile**  
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vue,nuxt,react,nextjs,tailwind,vite,flutter,dart" alt="Frontend & Mobile Stack" />
+## Selected Works
+
+| Project | What it solves | Link |
+| --- | --- | --- |
+| **Puskeswan** | Internal animal healthcare management platform | Internal system |
+| **BeresinCV** | AI-assisted CV review and tidy-up | [beresincv.vixelcreative.codes](https://beresincv.vixelcreative.codes) |
+| **Shotflow** | Photography and video workflow | [shotflow.vixelcreative.codes](https://shotflow.vixelcreative.codes) |
+| **Wargahub** | Community treasury management | [wargahub.vixelcreative.codes](https://wargahub.vixelcreative.codes) |
+
+## Open Source
+
+- [**skill_fdk**](https://github.com/amdwildanabdillah/skill_fdk): AI skills and `.docx` templates for FDK UINSA thesis writing
+- [**skill_pasca_uinsa**](https://github.com/amdwildanabdillah/skill_pasca_uinsa): AI skills and `.docx` templates for Pascasarjana UINSA
+- Portfolio templates (Nuxt and vanilla HTML/CSS): [nuxtportfoliotemplate](https://github.com/amdwildanabdillah/nuxtportfoliotemplate), [nuxtportfoliotemplate-soft](https://github.com/amdwildanabdillah/nuxtportfoliotemplate-soft), [portfolio-template-v2_by-vixel](https://github.com/amdwildanabdillah/portfolio-template-v2_by-vixel)
+
+> Independent initiative, not an official campus product. AI is a helper tool, not the author.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,react,nextjs,flutter,dart,tailwind,supabase,firebase,vercel,cloudflare,figma,git,vscode" alt="Tech stack" />
 </p>
 
-**Backend & Database**  
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres" alt="Backend & Database Stack" />
-</p>
+## Connect
 
-**Workflow & Tools**  
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,linux" alt="Workflow & Tools" />
-</p>
+- Portfolio: [idanabdll.me](https://idanabdll.me)
+- Vixel Creative: [vixelcreative.codes](https://vixelcreative.codes)
+- LinkedIn: [ahmadwildanabdillah-vixel](https://linkedin.com/in/ahmadwildanabdillah-vixel)
+- Email: [wildan@idanabdll.me](mailto:wildan@idanabdll.me)
 
----
+<div align="center">
 
-### Activity & Metrics
+*Turning complex ideas into simple, functional software.*
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=amdwildanabdillah&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" height="160" />
-</p>
-
----
-
-### Connect
-
-<p align="left">
-  <a href="https://idanabdll.me" target="_blank">
-    <img src="./lp.png" alt="Portfolio" width="40" height="40" />
-  </a>
-  &nbsp;
-  <a href="https://vixelcreative.codes" target="_blank">
-    <img src="./vixel.png" alt="Vixel Creative" width="40" height="40" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/ahmadwildanabdillah-vixel" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" />
-  </a>
-  &nbsp;
-  <a href="mailto:hello@vixelcreative.codes">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40" />
-  </a>
-</p>
-
----
-
-<p align="left">
-  <i>"Turning complex ideas into simple, functional software."</i>
-</p>
+</div>
